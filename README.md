@@ -4,8 +4,6 @@
 
 **AI 코딩 에이전트가 "했다"고 말하는 대신, 게이트가 "했다"고 말하게 만드는 최소 하네스**
 
-[🧪 harness-lab (실험 저장소)](https://github.com/kyungchan3007/Harness) · [📝 CHANGELOG](CHANGELOG.md)
-
 ![template](https://img.shields.io/badge/GitHub-Template-2ea44f?logo=github)
 ![node](https://img.shields.io/badge/Node-22+-339933?logo=node.js&logoColor=white)
 ![deps](https://img.shields.io/badge/dependencies-0-blue)
